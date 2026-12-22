@@ -46,3 +46,5 @@ author_profile: true
 - **Xintao Xia**, Jia Gu. (2026). [Differentially private statistical inference for rankings from pairwise comparisons](http://arxiv.org/abs/2611.13485).
 
 - Jingcheng He§, Zinan Zhao, Wenguang Sun, **Xintao Xia**† (2026). [Simultaneous inference for watermark proportions in LLM-generated text](https://arxiv.org/abs/2611.32674).
+
+- Yuwen Chen§, Chendi Wang, **Xintao Xia**† (2026). [Statistical inference for differentially private decentralized stochastic gradient descent with random walk communication](http://arxiv.org/abs/2612.31823).
