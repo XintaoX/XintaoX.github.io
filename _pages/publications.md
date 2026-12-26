@@ -15,6 +15,8 @@ author_profile: true
 
 ## Journals
 
+- **Xintao Xia**, Linjun Zhang, Zhanrui Cai (2026). [Statistical inference for differentially private stochastic gradient descent](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2771549). Journal of the American Statistical Association.
+
 - **Xintao Xia**, Yumou Qiu (2026). [Multiply robust inference of average treatment effects by high-dimensional empirical likelihood](https://academic.oup.com/biometrics/article-abstract/82/3/ujag149/8788688). Biometrics.
 
 - Zhanrui Cai, Sai Li, **Xintao Xia***, Linjun Zhang (2026). [Differentially private estimation and inference in high-dimensional regression with FDR control](http://jmlr.org/papers/v27/24-1413.html). Journal of Machine Learning Research.
@@ -24,8 +26,6 @@ author_profile: true
 - **Xintao Xia**, Xiaofei Zhang, Wayne A Fuller (2024). [Estimation for nearest neighbor imputed survey data](https://academic.oup.com/jssam/advance-article-abstract/doi/10.1093/jssam/smae048/7964745?utm_source=advanceaccess&utm_campaign=jssam&utm_medium=email), Journal of Survey Statistics and Methodology.
 
 - **Xintao Xia**, Zhanrui Cai (2023). [Adaptive false discovery rate control with privacy guarantee](https://jmlr.org/papers/v24/23-0039.html), Journal of Machine Learning Research. [[Code and Related Files](https://github.com/XintaoX/DP_FDR)]
-
-- **Xintao Xia**, Linjun Zhang, Zhanrui Cai (2026). [Statistical inference for differentially private stochastic gradient descent](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2771549). Journal of the American Statistical Association.
 
 ## Conferences
 
