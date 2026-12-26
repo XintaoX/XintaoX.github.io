@@ -25,7 +25,7 @@ author_profile: true
 
 - **Xintao Xia**, Zhanrui Cai (2023). [Adaptive false discovery rate control with privacy guarantee](https://jmlr.org/papers/v24/23-0039.html), Journal of Machine Learning Research. [[Code and Related Files](https://github.com/XintaoX/DP_FDR)]
 
-- **Xintao Xia**, Linjun Zhang, Zhanrui Cai (2025). [Statistical inference for differentially private stochastic gradient descent](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2771549). [Journal of the American Statistical Association.]
+- **Xintao Xia**, Linjun Zhang, Zhanrui Cai (2025). [Statistical inference for differentially private stochastic gradient descent](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2771549). Journal of the American Statistical Association.
 
 ## Conferences
 
